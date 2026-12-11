@@ -1,6 +1,6 @@
 # OTOY Studio MCP server
 
-Create images, video, 3D models, audio and Gaussian splats from your coding agent or AI assistant with [OTOY Studio](https://otoy.studio), the production studio from the makers of OctaneRender.
+Create images, video, 3D models, audio and Gaussian splats from ChatGPT, Claude or your coding agent with [OTOY Studio](https://otoy.studio), the production studio from the makers of OctaneRender.
 
 ```
 https://canvas-mcp.otoy.studio/mcp
@@ -35,6 +35,13 @@ Restart Claude Code if it is running, run `/mcp`, select `otoy-studio`, choose A
 ### Claude app (web and desktop)
 
 Open **Settings**, then **Connectors**, choose **Add custom connector**, name it OTOY Studio, paste `https://canvas-mcp.otoy.studio/mcp`, choose **Connect** and sign in.
+
+### ChatGPT (web)
+
+1. Open **Plugins** in the sidebar, then **Add**, then **Add custom MCP server**.
+2. Name it OTOY Studio, paste `https://canvas-mcp.otoy.studio/mcp` as the server URL and keep Authentication on OAuth.
+3. Tick the acknowledgement, choose **Create as a plugin**, then **Continue to OTOY Studio** and sign in.
+4. In a chat, type `@OTOY Studio` and ask, for example, "check my credit balance" or "create a product photo of a ceramic mug on a wooden table, tell me the price first".
 
 ### Codex
 
